@@ -1,0 +1,493 @@
+{
+  "certificate": {
+    "signature": "035SfTPa87ZL39h4CQeQpj/FgZAYQyY9EXwopZergCmM/OsToojOUmFoADLXhVz+ACpGCyI4ReOx4zJdxZuRBg=="
+  },
+  "entries": [
+    {
+      "description": "Native PC version of The Legend of Zelda: Ocarina of Time. Built from the Switch 2 version. Needs your own .nup file or game folder.",
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "icon": "https://git.magicbean.dev/repo-avatars/ed1fb15ffea139e59a4f0e94f19cdc8e6a4b476c63d8cd0eb811428903da0213",
+      "id": "longshot",
+      "logo": "https://recompstore.com/media/pc-shipwright-logo-d1aaa3a0.png",
+      "name": "Longshot",
+      "origin": "Nintendo Switch 2",
+      "publisher": "MagicBeanDev",
+      "repository": "https://git.magicbean.dev/MagicBeanDev/Longshot",
+      "tags": [
+        "adventure"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-19"
+    },
+    {
+      "description": "Native PC version of The Legend of Zelda: Breath of the Wild. Needs your own game folder, version 1.9.0.",
+      "game": "The Legend of Zelda: Breath of the Wild",
+      "icon": "https://recompstore.com/media/pc-savagewindrecomp-icon-03502040.png",
+      "id": "savagewindrecomp",
+      "logo": "https://recompstore.com/media/pc-savagewindrecomp-logo-0e0d718b.png",
+      "name": "Savage Wind",
+      "origin": "Nintendo Switch",
+      "publisher": "Revivedx",
+      "repository": "https://github.com/Revivedx/SavageWindRecomp",
+      "tags": [
+        "adventure"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-21"
+    },
+    {
+      "description": "Native PC version of The Legend of Zelda: Ocarina of Time. Built from the Switch 2 version. Needs your own .nup file or game folder.",
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "icon": "https://recompstore.com/media/pc-rekarina-icon-72d645b9.png",
+      "id": "rekarina",
+      "logo": "https://recompstore.com/media/pc-shipwright-logo-d1aaa3a0.png",
+      "name": "Rekarina",
+      "origin": "Nintendo Switch 2",
+      "publisher": "hooxielooxie",
+      "repository": "https://github.com/hooxielooxie/Rekarina",
+      "tags": [
+        "adventure"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-16"
+    },
+    {
+      "description": "Native PC version of The Legend of Zelda: Ocarina of Time. Built from the Switch 2 version. Needs your own .nup file or game folder.",
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "icon": "https://raw.githubusercontent.com/Sacrappy/HeyListen/v0.4.4/engine/assets/heylisten.png",
+      "id": "heylisten",
+      "logo": "https://recompstore.com/media/pc-shipwright-logo-d1aaa3a0.png",
+      "name": "HeyListen",
+      "origin": "Nintendo Switch 2",
+      "publisher": "Sacrappy",
+      "repository": "https://github.com/Sacrappy/HeyListen",
+      "tags": [
+        "adventure"
+      ],
+      "type": "recomp",
+      "updated": "2026-11-29"
+    },
+    {
+      "description": "Native PC version of The Legend of Zelda: Tears of the Kingdom. Needs your own game and update files, and your keys.",
+      "game": "The Legend of Zelda: Tears of the Kingdom",
+      "icon": "https://recompstore.com/media/pc-totk-pc-recomp-icon-b8ba6ec9.png",
+      "id": "totk-pc-recomp",
+      "logo": "https://recompstore.com/media/pc-totk-pc-recomp-sloppy-additions-logo-48a816e5.png",
+      "name": "TotK Recomp",
+      "origin": "Nintendo Switch",
+      "publisher": "valentderah",
+      "repository": "https://github.com/valentderah/totk-pc-recomp",
+      "tags": [
+        "adventure"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-14"
+    },
+    {
+      "description": "Native PC version of The Legend of Zelda: Tears of the Kingdom. A TotK Recomp fork with more graphics and camera options. Needs your own game and update files, and your keys.",
+      "game": "The Legend of Zelda: Tears of the Kingdom",
+      "icon": "https://recompstore.com/media/pc-totk-pc-recomp-sloppy-additions-icon-b73f21e6.png",
+      "id": "totk-pc-recomp-sloppy-additions",
+      "logo": "https://recompstore.com/media/pc-totk-pc-recomp-sloppy-additions-logo-48a816e5.png",
+      "name": "TotK Recomp SLOPPY ADDITIONS",
+      "origin": "Nintendo Switch",
+      "publisher": "EmperorRK",
+      "repository": "https://github.com/EmperorRK/totk-pc-recomp-SLOPPY-ADDITIONS",
+      "tags": [
+        "adventure",
+        "fork"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-20"
+    },
+    {
+      "description": "Native PC version of Super Mario Odyssey. Needs your own copy of version 1.0.0.",
+      "game": "Super Mario Odyssey",
+      "icon": "https://raw.githubusercontent.com/rwwo8/OdysseyRecomp/0.3.1/docs/icon/icon_512.png",
+      "id": "odysseyrecomp",
+      "logo": "https://recompstore.com/media/pc-powerfulmoon-logo-6a3b30ee.png",
+      "name": "Odyssey Recomp",
+      "origin": "Nintendo Switch",
+      "publisher": "rwwo8",
+      "repository": "https://github.com/rwwo8/OdysseyRecomp",
+      "tags": [
+        "platformer"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-17"
+    },
+    {
+      "description": "Native PC version of Super Mario Odyssey. Needs your own extracted game folder, version 1.0.0 or 1.4.1.",
+      "game": "Super Mario Odyssey",
+      "icon": "https://recompstore.com/media/pc-super-odyssey-pc-recomp-icon-44e9a43b.png",
+      "id": "super-odyssey-pc-recomp",
+      "logo": "https://recompstore.com/media/pc-powerfulmoon-logo-6a3b30ee.png",
+      "name": "Super Odyssey PC Recomp",
+      "origin": "Nintendo Switch",
+      "publisher": "Simon3Sarkis",
+      "repository": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp",
+      "tags": [
+        "platformer"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-21"
+    },
+    {
+      "description": "Native PC version of Fire Emblem: Fortune's Weave. Needs your own .nup file or game folder.",
+      "game": "Fire Emblem: Fortune's Weave",
+      "icon": "https://recompstore.com/media/pc-obeliskchamber-icon-3de2c8b6.png",
+      "id": "obeliskchamber",
+      "logo": "https://recompstore.com/media/pc-obeliskchamber-logo-4ba675da.png",
+      "name": "Obelisk Chamber",
+      "origin": "Nintendo Switch 2",
+      "publisher": "xinthefreefallxai",
+      "repository": "https://github.com/xinthefreefallxai/ObeliskChamber",
+      "tags": [
+        "strategy"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-19"
+    },
+    {
+      "description": "Native PC version of Hyrule Warriors: Age of Calamity. Early alpha. Needs your own game and update files, and your keys.",
+      "game": "Hyrule Warriors: Age of Calamity",
+      "icon": "https://recompstore.com/media/pc-ageofcalamityrecomp-icon-db04d306.png",
+      "id": "ageofcalamityrecomp",
+      "logo": "https://recompstore.com/media/pc-ageofcalamityrecomp-logo-6d045417.png",
+      "name": "AgeOfCalamityRecomp",
+      "origin": "Nintendo Switch",
+      "publisher": "eliasm4r",
+      "repository": "https://github.com/eliasm4r/AgeOfCalamityRecomp",
+      "tags": [
+        "action"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-21"
+    },
+    {
+      "description": "Native PC version of Perfect Dark Zero. Needs your own European disc image or game folder.",
+      "game": "Perfect Dark Zero",
+      "icon": "https://recompstore.com/media/pc-perfectdarkzerorecomp-icon-0b80fd44.png",
+      "id": "perfectdarkzerorecomp",
+      "logo": "https://recompstore.com/media/pc-perfectdarkzerorecomp-logo-db5ace19.png",
+      "name": "Perfect Dark Zero Recomp",
+      "origin": "Xbox 360",
+      "publisher": "nikolaygorb",
+      "repository": "https://github.com/nikolaygorb/PerfectDarkZeroRecomp",
+      "tags": [
+        "shooter"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-18"
+    },
+    {
+      "description": "Native PC version of Dragon Quest IX: Sentinels of the Starry Skies. Needs your own European or USA ROM.",
+      "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+      "icon": "https://recompstore.com/media/pc-dq9recompiled-icon-71d61e01.png",
+      "id": "dq9recompiled",
+      "logo": "https://recompstore.com/media/pc-dq9recompiled-logo-bdd2c603.png",
+      "name": "DQ9Recompiled",
+      "origin": "Nintendo DS",
+      "publisher": "birabittoh",
+      "repository": "https://github.com/birabittoh/DQ9Recompiled",
+      "tags": [
+        "rpg"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-08"
+    },
+    {
+      "description": "Native PC version of Skate 3. Needs your own disc image.",
+      "game": "Skate 3",
+      "icon": "https://recompstore.com/media/pc-skate3recomp-icon-6c94bd99.png",
+      "id": "skate3recomp",
+      "logo": "https://recompstore.com/media/pc-skate3recomp-logo-bef0458e.png",
+      "name": "Skate 3 Recomp",
+      "origin": "Xbox 360",
+      "publisher": "mchughalex",
+      "repository": "https://github.com/mchughalex/skate3recomp",
+      "tags": [
+        "sports"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-08"
+    },
+    {
+      "description": "Native PC version of Dante's Inferno. Beta. Needs your own game folder.",
+      "game": "Dante's Inferno",
+      "icon": "https://recompstore.com/media/pc-hells-gate-recomp-icon-98329c9d.png",
+      "id": "hells-gate-recomp",
+      "logo": "https://recompstore.com/media/pc-hells-gate-recomp-logo-7fa44b6d.png",
+      "name": "Hell's Gate",
+      "origin": "Xbox 360",
+      "publisher": "florinp93",
+      "repository": "https://github.com/florinp93/hells-gate-recomp",
+      "tags": [
+        "action"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-07"
+    },
+    {
+      "description": "Native PC version of Bayonetta 3. Needs your own copy of the game with update 1.2.0.",
+      "game": "Bayonetta 3",
+      "icon": "https://recompstore.com/media/pc-witch-time-icon-c13c6d3e.png",
+      "id": "witch-time",
+      "logo": "https://recompstore.com/media/pc-bayo3-recomp-logo-7cc986df.png",
+      "name": "Witch Time",
+      "origin": "Nintendo Switch",
+      "publisher": "Zexyen",
+      "repository": "https://github.com/Zexyen/Witch-Time",
+      "tags": [
+        "action"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-21"
+    },
+    {
+      "description": "Native PC version of Gran Turismo 3: A-Spec. Needs your own USA, European or Japanese disc image.",
+      "game": "Gran Turismo 3: A-Spec",
+      "icon": "https://recompstore.com/media/pc-gt3-revisited-icon-738855c9.png",
+      "id": "gt3-revisited",
+      "logo": "https://recompstore.com/media/pc-gt3-revisited-logo-b332e2b9.png",
+      "name": "GT3 Revisited",
+      "origin": "PlayStation 2",
+      "publisher": "matt-pulsipher",
+      "repository": "https://github.com/matt-pulsipher/GT3-revisited",
+      "tags": [
+        "racing"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-19"
+    },
+    {
+      "description": "Native PC version of Super Smash Bros. Melee. Online play and unlocked frame rate. Needs your own USA 1.02 disc image.",
+      "game": "Super Smash Bros. Melee",
+      "icon": "https://recompstore.com/media/pc-melee-unlocked-icon-103dc8eb.png",
+      "id": "melee-unlocked",
+      "name": "Melee Unlocked",
+      "origin": "GameCube",
+      "publisher": "Hero88go",
+      "repository": "https://github.com/Hero88go/melee-unlocked",
+      "tags": [
+        "fighting",
+        "online"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-21"
+    },
+    {
+      "description": "Native PC version of Crash Bandicoot. Needs your own USA disc image.",
+      "game": "Crash Bandicoot",
+      "icon": "https://recompstore.com/media/pc-crashbandicoot-launcher-icon-76ee2ae0.png",
+      "id": "crashbandicoot-launcher",
+      "name": "Crash Bandicoot Launcher",
+      "origin": "PlayStation",
+      "publisher": "Matteo842",
+      "repository": "https://github.com/Matteo842/CrashBandicoot-Launcher",
+      "tags": [
+        "platformer"
+      ],
+      "type": "recomp",
+      "updated": "2026-11-30"
+    },
+    {
+      "description": "Native PC version of Luigi's Mansion 3. Early version. Needs your own copy of version 1.4.0.",
+      "game": "Luigi's Mansion 3",
+      "icon": "https://recompstore.com/media/pc-hotel-luigi-icon-e13f8071.png",
+      "id": "hotel-luigi",
+      "logo": "https://recompstore.com/media/pc-hotel-luigi-logo-8345c046.png",
+      "name": "Hotel Luigi",
+      "origin": "Nintendo Switch",
+      "publisher": "Zexyen",
+      "repository": "https://github.com/Zexyen/Hotel-Luigi",
+      "tags": [
+        "adventure"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-21"
+    },
+    {
+      "description": "Native PC version of Animal Crossing: New Horizons. Needs your own extracted game folder with update 3.0.3.",
+      "game": "Animal Crossing: New Horizons",
+      "icon": "https://recompstore.com/media/pc-acnhrecomp-icon-6d7e4932.png",
+      "id": "projectdodo",
+      "logo": "https://recompstore.com/media/pc-acnhrecomp-logo-2c368446.png",
+      "name": "Project Dodo",
+      "origin": "Nintendo Switch",
+      "publisher": "Nycolazs",
+      "repository": "https://github.com/Nycolazs/ProjectDodo",
+      "tags": [
+        "simulation"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-15"
+    },
+    {
+      "description": "Native PC version of Demon's Souls. Alpha. Needs your own USA, European, Japanese or Asian game folder.",
+      "game": "Demon's Souls",
+      "icon": "https://recompstore.com/media/pc-soulbrandt-icon-9c915800.png",
+      "id": "soulbrandt",
+      "logo": "https://recompstore.com/media/pc-soulbrandt-logo-717be6b8.png",
+      "name": "Soulbrandt",
+      "origin": "PlayStation 3",
+      "publisher": "JonathanDC64",
+      "repository": "https://github.com/JonathanDC64/Soulbrandt",
+      "tags": [
+        "rpg"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-13"
+    },
+    {
+      "description": "Native PC version of Pokémon XD: Gale of Darkness. Needs your own USA disc image.",
+      "game": "Pokémon XD: Gale of Darkness",
+      "icon": "https://recompstore.com/media/pc-pokemon-xd-pc-port-icon-4506e562.png",
+      "id": "pokemon-xd-pc-port",
+      "logo": "https://recompstore.com/media/pc-pokemon-xd-pc-port-logo-36d740e8.png",
+      "name": "Pokémon XD PC",
+      "origin": "GameCube",
+      "publisher": "imyourhuckleberryponcho",
+      "repository": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port",
+      "tags": [
+        "rpg"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-21"
+    },
+    {
+      "description": "Native PC version of Shadow of the Colossus. Needs your own USA or European disc image.",
+      "game": "Shadow of the Colossus",
+      "icon": "https://recompstore.com/media/pc-shadowofthecolossuspc-icon-039f410d.png",
+      "id": "shadowofthecolossuspc",
+      "name": "Shadow of the Colossus PC",
+      "origin": "PlayStation 2",
+      "publisher": "GenissonEmilio",
+      "repository": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC",
+      "tags": [
+        "adventure"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-21"
+    },
+    {
+      "description": "Native PC version of Chrono Trigger. Needs your own ROM.",
+      "game": "Chrono Trigger",
+      "icon": "https://recompstore.com/media/pc-egg-of-time-icon-b47cf2c9.png",
+      "id": "egg-of-time",
+      "logo": "https://recompstore.com/media/pc-egg-of-time-logo-730a461e.png",
+      "name": "Egg of Time",
+      "origin": "Nintendo DS",
+      "publisher": "power-pudu",
+      "repository": "https://github.com/power-pudu/egg-of-time",
+      "tags": [
+        "rpg"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-18"
+    },
+    {
+      "description": "Native PC version of Grand Theft Auto: San Andreas. Needs your own USA 1.03 disc image.",
+      "game": "Grand Theft Auto: San Andreas",
+      "icon": "https://recompstore.com/media/pc-gta-sa-ps2-recompiled-icon-5b5c7266.png",
+      "id": "gta-sa-ps2-recompiled",
+      "logo": "https://recompstore.com/media/pc-gta-sa-ps2-recompiled-logo-bdd0fd3f.png",
+      "name": "GTA San Andreas PS2 Recompiled",
+      "origin": "PlayStation 2",
+      "publisher": "batinium",
+      "repository": "https://github.com/batinium/gta-sa-ps2-recompiled",
+      "tags": [
+        "action",
+        "open world"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-17"
+    },
+    {
+      "description": "Native PC version of Eternal Sonata. Needs your own Xbox 360 or PS3 disc image or game folder.",
+      "game": "Eternal Sonata",
+      "icon": "https://recompstore.com/media/pc-eternalsonatareprise-icon-071a2d09.png",
+      "id": "eternalsonatareprise",
+      "logo": "https://recompstore.com/media/pc-eternalsonatareprise-logo-14e399a1.png",
+      "name": "Eternal Sonata: Reprise",
+      "origin": "Xbox 360",
+      "publisher": "birabittoh",
+      "repository": "https://github.com/birabittoh/EternalSonataReprise",
+      "tags": [
+        "rpg"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-03"
+    },
+    {
+      "description": "Native PC version of Mario Kart 7. Needs your own decrypted copy of the game.",
+      "game": "Mario Kart 7",
+      "icon": "https://recompstore.com/media/pc-mk7recomp-icon-50b69c0a.png",
+      "id": "mk7recomp",
+      "logo": "https://recompstore.com/media/pc-mk7recomp-logo-e93c6657.png",
+      "name": "Mario Kart 7 Recompiled",
+      "origin": "Nintendo 3DS",
+      "publisher": "nvd123-YT",
+      "repository": "https://github.com/nvd123-YT/MK7Recomp",
+      "tags": [
+        "racing"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-17"
+    },
+    {
+      "description": "Native PC version of inFAMOUS 2. Needs your own game folder.",
+      "game": "inFAMOUS 2",
+      "icon": "https://recompstore.com/media/pc-infamous2-port-icon-86a03763.png",
+      "id": "infamous2-port",
+      "logo": "https://recompstore.com/media/pc-infamous2-port-logo-075c39eb.png",
+      "name": "inFAMOUS 2 PC Port",
+      "origin": "PlayStation 3",
+      "publisher": "SamiEnazi",
+      "repository": "https://github.com/SamiEnazi/infamous2-port",
+      "tags": [
+        "action"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-02"
+    },
+    {
+      "description": "Native PC version of OutRunners. Needs your own arcade ROM set.",
+      "game": "OutRunners",
+      "icon": "https://recompstore.com/media/pc-outrunners-port-icon-1a383595.png",
+      "id": "outrunners-port",
+      "logo": "https://recompstore.com/media/pc-outrunners-port-logo-e67d552a.png",
+      "name": "OutRunners",
+      "origin": "Arcade",
+      "publisher": "cheviman",
+      "repository": "https://github.com/cheviman/outrunners-port",
+      "tags": [
+        "racing"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-21"
+    },
+    {
+      "description": "Native PC version of Mario Party 2. Needs your own USA ROM.",
+      "game": "Mario Party 2",
+      "icon": "https://recompstore.com/media/pc-mario-party-2-recomp-icon-5f2dad23.png",
+      "id": "mario-party-2-recomp",
+      "logo": "https://recompstore.com/media/pc-mario-party-2-recomp-logo-7905c2b4.png",
+      "name": "Mario Party 2: Recompiled",
+      "origin": "Nintendo 64",
+      "publisher": "n64hub",
+      "repository": "https://github.com/n64hub/mario-party-2-recomp",
+      "tags": [
+        "party"
+      ],
+      "type": "recomp",
+      "updated": "2026-12-21"
+    }
+  ],
+  "format": 1,
+  "key": "bA9UJiwYsuaMV7qHted0VEuBtqgAZx/imRjTf1ldAPg=",
+  "name": "RecompGS",
+  "publisher": "MyGS",
+  "serial": 1,
+  "url": "https://raw.githubusercontent.com/ali-commits/RecompGS/main/index.json"
+}
